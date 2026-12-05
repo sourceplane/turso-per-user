@@ -207,6 +207,5 @@ own domain:
 
 The site is the Turso Per User Starter
 ([notrab/turso-per-user-starter](https://github.com/notrab/turso-per-user-starter)),
-the template behind Vercel's Turso Per User Starter (demo at
-https://turso-per-user-starter.vercel.app). It carries no licence: no
+the template behind Vercel's Turso Per User Starter. It carries no licence: no
 LICENSE file, no `license` in its `package.json`, and GitHub records none.
